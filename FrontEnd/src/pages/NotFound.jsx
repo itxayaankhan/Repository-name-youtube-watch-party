@@ -1,0 +1,1 @@
+import React from "react";import {Link} from "react-router-dom";export default function NotFound(){return <main className="center"><section className="form-card"><div className="eyebrow">404</div><h1>Room not found</h1><p>The page you requested does not exist.</p><Link className="btn primary wide" to="/">Back home</Link></section></main>}
